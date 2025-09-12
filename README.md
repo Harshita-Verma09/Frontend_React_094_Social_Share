@@ -18,6 +18,7 @@ A simple React + TypeScript app to share your social profiles and copy their lin
 
 ### Installation
 
+
 ```sh
 npm install
 ```
